@@ -1,4 +1,4 @@
-Welcome to the wurmABot wiki!
+# Welcome to the wurmABot wiki!
 
 The Bot is current in development stage. Therefore is a public usage not comfortable. Check my Bot again in some weeks, than you should able to use it.
 
@@ -9,19 +9,17 @@ Means when you enter a special word, he will show you the related Informations.
 
 The List of this words can you find [[here|special chat words]].
 
-## the commands ##
-There are some Slashcommands, shown when you enter a slash...
+## What is wurmABot?
 
-## other commands ##
-See [[LowLevelCommands]] for more information..
+wurmABot is a Discord Bot for the game [[Wurm Online (Homepage)|https://www.wurmonline.com]], the Bot selfish isn't from CodeClubAB, but the Game :)
 
-## Questions ##
-The bot can answer to some Questions.
-Please checkout the [[Questions]]-Page.
+The Idea behind is: Give you a Bot that support you by playing WurmOnline. Without being active in WurmOnline selfish.
 
-## Other Interactions ##
-- The Bot will be learned from You!
-See [[Learning]] for more information.
+The Bot based upon JavaScript ES6.
+* used [[Discord.js|https://discord.js.org/]] Ver 14.14
+* used Pino as Log-Engine
+* used internal iWurmOnlineApi Ver 1.0.1
+* used internal iWurmCalendarApi Ver 1.0.1
 
+The Bot Version is 2.0.0.1 Beta
 
-Also Possible things can you see in the  [[Others]]-Page.
