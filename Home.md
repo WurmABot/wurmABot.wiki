@@ -7,7 +7,7 @@ The most of them will be work over a simple chatinput.
 
 Means when you enter a special word, he will show you the related Informations.
 
-The List of this words can you find [[special chat words|here]].
+The List of this words can you find [[here|special chat words]].
 
 ## the commands ##
 There are some Slashcommands, shown when you enter a slash...
