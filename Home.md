@@ -20,6 +20,7 @@ The Bot based upon JavaScript ES6.
 * used Pino as Log-Engine
 * used internal iWurmOnlineApi Ver 1.0.1
 * used internal iWurmCalendarApi Ver 1.0.1
+* used sqlite3 as Database
 
 The Bot Version is 2.0.0.1 Beta
 
