@@ -2,6 +2,13 @@ Welcome to the wurmABot wiki!
 
 The Bot is current in development stage. Therefore is a public usage not comfortable. Check my Bot again in some weeks, than you should able to use it.
 
+This bot has some different functional actions.
+The most of them will be work over a simple chatinput.
+
+Means when you enter a special word, he will show you the related Informations.
+
+The List of this words can you find [special chat words|here].
+
 ## the commands ##
 There are some Slashcommands, shown when you enter a slash...
 
