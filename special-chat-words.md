@@ -9,3 +9,4 @@ This Page contains the List of special Words, that you can enter in Discord's Ch
 ## Other terms
 * **date** or **what is the date?** : Replys the current Date of Bot's Servertime.
 * **time** or **what is the time?** : Replys the current Time of Bot's Servertime.
+* **hello** : Reply with a greeting.
