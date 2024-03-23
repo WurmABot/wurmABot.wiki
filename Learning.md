@@ -1,4 +1,4 @@
-# Learning the Bot
+# Teaching the Bot
 
 Yes, this bot will be soon earning. But at this stage it is relative useless.
 in Future
