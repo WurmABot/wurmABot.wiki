@@ -1,6 +1,5 @@
-other things that the bot can understand:
+This Page has currently no contents.
 
-* Hey Bot
-* Hello (and the swedish version)
-* hallo
+
+
 
