@@ -10,3 +10,4 @@ This Page contains the List of special Words, that you can enter in Discord's Ch
 * **date** or **what is the date?** : Replys the current Date of Bot's Servertime.
 * **time** or **what is the time?** : Replys the current Time of Bot's Servertime.
 * **hello** : Reply with a greeting.
+* **Hey Bot** : Reply with a greeting, and a Link to this Wiki.
