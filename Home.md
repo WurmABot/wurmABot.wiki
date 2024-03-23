@@ -8,7 +8,7 @@ The most of them will be work over a simple chatinput.
 Means when you enter a special word, he will show you the related Informations.
 
 The List of this words can you find [[here|special chat words]].
-
+Also support WurmABot now a special Feature, calls "Hey Bot". Click on [[Hey Bot Documentation]] for get more Infos about it. 
 ## What is wurmABot?
 
 wurmABot is a Discord Bot for the game [[Wurm Online (Homepage)|https://www.wurmonline.com]], the Bot selfish isn't from CodeClubAB, but the Game :)
