@@ -11,4 +11,5 @@ When your "Hey Bot," message will follow by the following Questions, the Bot is 
 * What is a ...... : [creature (Name)] or [ressource node (Name)] : shows you the Information to this Creature or the Ressource Node.
 * What is  ...... : [creature (Name)] or [ressource node (Name)]  : shows you the Information to this Creature or the Ressource Node.
 * i see a ..... : [Creature (Name)] or [ressource node (Name)] : shows you an shorter Information to this Creature or Ressource Node.
+* where is .... : [Deed Name], [TowerGuard Name], or [MissionStructure Name]: reply with a Link, to related YagaMap Position, if the Bot found the entry.
 
