@@ -244,7 +244,7 @@ As first you need to initialize it. like:
 
 after this you need to set the WurmDate/time.
 WurmABot do this by using the function 
-``myCal.setWurmDateFromServerParsedLong(dateArray)``
+``myCal.setWurmDateFromServerParsedLong(dateArray);``
 
 the dateArray in this example was defined by another function before.
 
