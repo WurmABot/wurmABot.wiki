@@ -252,5 +252,5 @@ for let run the time foreward, use wurmabot this to functions:
 ``var tickTime=myCal.getTickTime();``
 ... calculate it to the current loop ...
 ... and execute at TickTime:
-``mycal.makeTick();``
+``myCal.makeTick();``
 
