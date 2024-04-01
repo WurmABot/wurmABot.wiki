@@ -250,7 +250,7 @@ the dateArray in this example was defined by another function before.
 
 for let run the time foreward, use wurmabot this to functions:
 ``var tickTime=myCal.getTickTime();``
-# ... calculate it to the current loop ...
-# and execute at TickTime:
+... calculate it to the current loop ...
+... and execute at TickTime:
 ``mycal.makeTick();``
 
