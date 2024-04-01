@@ -11,7 +11,11 @@ The List of this words can you find [[here|special chat words]].
 Also support WurmABot now a special Feature, calls "Hey Bot". Click on [[Hey Bot Documentation]] for get more Infos about it. 
 
 There are some supported SlashCommands. You can see the list  [[here|Supported SlashCommands]]. 
+The InternalApi Documentation can you find [[here|WurmABot Apis]].
+
 ## What is wurmABot?
+
+
 
 wurmABot is a Discord Bot for the game [[Wurm Online (Homepage)|https://www.wurmonline.com]], the Bot selfish isn't from CodeClubAB, but the Game :)
 
