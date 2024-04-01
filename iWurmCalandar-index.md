@@ -236,3 +236,21 @@ Calculate internal the Day in Year from internal values: Day in Month, Month of 
 ** _addCalcOverall(what)**
 controlls the internal calling of the _setCalc....() Workflow.
 
+## How to use?
+this api is written as an JavaScript class.
+As first you need to initialize it. like:
+
+``var myCal=new iWurmCalendar();``
+
+after this you need to set the WurmDate/time.
+WurmABot do this by using the function 
+``myCal.setWurmDateFromServerParsedLong(dateArray)``
+
+the dateArray in this example was defined by another function before.
+
+for let run the time foreward, use wurmabot this to functions:
+``var tickTime=myCal.getTickTime();
+# ... calculate it to the current loop ...
+# and execute at TickTime:
+mycal.makeTick();``
+
