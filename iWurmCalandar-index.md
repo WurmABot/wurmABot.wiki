@@ -212,7 +212,7 @@ used by setWurmTime, set the Seconds (parameter s) of the WurmDay.
 used only internal!! Converting the DayName (dayName) to an Integer and set it to an iternal value.
 returns nothing
 
-** _setWeekInMonth(w)**
+**_setWeekInMonth(w)**
 used only internal, set week in Month to Value of parameter w.
 
 **_setMonthByStarfall(sf)**
