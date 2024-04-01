@@ -150,4 +150,89 @@ w =week, should be a integer (1-4) of the current WurmWeek.
 sf =Starfall, should be a valid Starfall Name current WurmMonth.
 y =Year, should be a valid Year current WurmDate.
 
-getTickTime() 
+**getTickTime()** 
+try to calculate the time in MicroSeconds until the NextExternalTick should be triggered.
+returns a long integer of Microseconds
+
+**makeTick()**
+a function of type void.
+trigger internal
+_nextWurmHour();
+and set Minute to 0.
+based upon getTickTime Calculations
+
+**setWurmDateFromServerParsedLong(incArray)**
+that function is a bit Complexer than setWurmDateFromServerParsed().
+it awaits an Array of 6 Values:
+dayName=incArray[0];
+weekInMonth=incArray[1];
+sfName=incArray[2];
+year=incArray[3];
+hour=incArray[4];
+min=incArray[5];
+sec=incArray[6];
+
+returns only true
+
+**setWurmDateLonger(d,w,m,y)**
+this function set the wurmtime by (d=Day in Month), (w=week in Month), (m=month as integer) (y=year)
+returns nothing, converting the wurmtime from this values.
+
+**setWurmDateShort(d,m,y)**
+this function set the wurmtime by (d=Day in Month),  (m=month as integer), (y=year)
+returns nothing, converting the wurmtime from this values.
+
+
+**setWurmDateShort(d,m,y)**
+this function set the wurmtime by (d=Day in Month),  (m=month as integer), (y=year)
+returns nothing, converting the wurmtime from this values.
+
+**setWurmTime(h,m,s)**
+this function set the wurmtime by (h=Hour),  (m=Minutes), (s=Seconds)
+returns nothing
+
+**setWurmTimeString(str)** 
+this function set the wurmtime-string of stats.xml tag wurmtime to an internal value
+returns nothing
+
+**_setHourOfDay(h)**
+called by setWurmTime, set the Hour of an WurmDay to integer of parameter h.
+returns nothing
+
+**_setByIncomming(src)**
+is an internal workflow controller, for converting values
+
+**_setMinuteOfHour(m)**
+used by setWurmTime, set the Minute (parameter m) of the WurmDay.
+
+**_setSecondsOfMinute(s)**
+used by setWurmTime, set the Seconds (parameter s) of the WurmDay.
+
+**_setDayByName(dayName)**
+used only internal!! Converting the DayName (dayName) to an Integer and set it to an iternal value.
+returns nothing
+
+** _setWeekInMonth(w)**
+used only internal, set week in Month to Value of parameter w.
+
+**_setMonthByStarfall(sf)**
+used only internal, set month integer by Converting the String of parameter sf into in Month-Value.
+
+**_setWurmYear(y)**
+set the WurmYear to the value of parameter y.
+
+**_setCalcDayInWeek()**
+Calculate The internal Day in Week from internal value Day in Month.
+
+**_setCalcWurmWeekInYear()**
+Calculate the internal WurmWeek In Year from internal values: Week in Month,  number of Month.
+
+**_setCalcDayInMonth()**
+Calculate internal the Day in Month from internal values: Day in Week, Week of Month.
+
+**_setCalcDayInYear()**
+Calculate internal the Day in Year from internal values: Day in Month, Month of Year.
+
+** _addCalcOverall(what)**
+controlls the internal calling of the _setCalc....() Workflow.
+
