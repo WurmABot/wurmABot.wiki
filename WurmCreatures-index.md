@@ -9,7 +9,8 @@ Changes:
 ***
 
 Possible Questions, on that this api will you gave a answer:
-*what is (creaturename)?
+
+* what is (creaturename)?
 * can i breed a (creaturename)?
 * can i ride a (creaturename)?
 * can i butcher a (creaturename)?
